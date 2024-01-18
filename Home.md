@@ -5,11 +5,13 @@ Welcome to the q2-amr wiki!
 
 This Figure contains all functionalities currently included in q2-amr. \
 (Blue: artifacts with semantic types, green: actions, red: visualizers, yellow: visualizations, grey: CARD website)
-
-
-
-
+\
+\
+\
 ![q2amr](https://github.com/bokulich-lab/q2-amr/assets/100149044/527605c8-d0ec-485b-9750-ec2f16c411ff)
+# Installation 
+
+Follow the installation instructions in the [README](https://github.com/bokulich-lab/q2-amr?tab=readme-ov-file#installation) to install q2-amr.
 
 # Usage Tutorial
 
@@ -21,7 +23,7 @@ This tutorial will show you how to annotate reads and MAGs with antimicrobial re
 * Visualize the annotations from MAGs in a heatmap using the `heatmap` function.
 
 
-Follow the instructions in the [README](https://github.com/bokulich-lab/q2-amr?tab=readme-ov-file#installation) to install q2-amr.
+
 
 ## Download CARD database
 
