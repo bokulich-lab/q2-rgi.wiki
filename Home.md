@@ -81,6 +81,35 @@ qiime amr heatmap \
   --p-cat drug_class \
   --o-visualization amr_annotation_mags/heatmap.qzv
 ```
+## Tabulate ARG annotations 
+
+With the `tabulate` visualizer of the q2-metadata plugin it is possible to generate a tabular view of ARG annotations, from MAGs or reads. The output visualization supports interactive filtering, sorting, and exporting to common file formats. All samples get combined into one table. \
+First you have to install q2-metadata into your environment.
+
+```shell
+mamba install \
+  -c conda-forge -c bioconda -c qiime2 -c defaults \
+  -c https://packages.qiime2.org/qiime2/2023.9/shotgun/released/ \
+  q2-metadata
+```
+Run visualizer with annotations from MAGs:
+```shell
+qiime metadata tabulate \
+  --m-input-file amr_annotations.qza \
+  --o-visualization amr_annotations_tabulated.qzv
+```
+Run visualizer with annotations from reads allele mapping output:
+```shell
+qiime metadata tabulate \
+  --m-input-file amr_annotation_reads/amr_allele_annotation.qza \
+  --o-visualization amr_annotation_reads/amr_allele_annotations_tabulated.qzv
+```
+Run visualizer with annotations from reads gene mapping output:
+```shell
+qiime metadata tabulate \
+  --m-input-file amr_annotation_reads/amr_gene_annotation.qza \
+  --o-visualization amr_annotation_reads/amr_gene_annotations_tabulated.qzv
+```
 
 ## Taxonomic predictions
 
