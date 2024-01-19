@@ -38,7 +38,7 @@ qiime amr fetch-card-database \
 
 To annotate reads with ARGs from CARD we can use the `annotate-reads-card` action. We can choose from three different alignment tools that should be used. The default and recommended aligner is [KMA](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2336-6). Per default the action maps reads to the ARG sequences on CARD but they can be additionally mapped to the WildCARD database and/or to three further detection models in CARD.
 
-For this tutorial we will map reads to CARD and additionally to WildCARD with the three further detection models included. You can download reads to test [here](https://github.com/VinzentRisch/Files/raw/main/reads.qza).
+For this tutorial we will map reads to CARD and additionally to WildCARD with the three further detection models included. You can download reads to test [here](https://github.com/bokulich-lab/q2-amr/wiki/raw/main/reads.qza).
 
 ```shell
 qiime amr annotate-reads-card \
