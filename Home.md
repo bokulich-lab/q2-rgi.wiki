@@ -36,7 +36,7 @@ qiime amr fetch-card-database \
 
 ## Annotate reads 
 
-To annotate reads with ARGs from CARD we can use the `annotate-reads-card` action. We can choose from three different alignment tools that should be used. The default and recommended aligner is [KMA](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2336-6). Per default the action maps reads to the ARG sequences on CARD but they can be additionally mapped to the WildCARD database and/or to three further detection models in CARD.
+To annotate reads with ARGs from CARD we can use the `annotate-reads-card` action. We can choose from three different alignment tools that should be used. The default and recommended aligner is [KMA](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2336-6). Per default the action maps reads to the ARG sequences on CARD but they can be additionally mapped to the WildCARD database and/or to three further detection models in CARD. Please refer to the [RGI](https://github.com/arpcard/rgi) documentation for more information on WildCARD and the detection models.
 
 For this tutorial we will map reads to CARD and additionally to WildCARD with the three further detection models included. You can download reads to test [here](https://github.com/bokulich-lab/q2-amr/wiki/reads.qza).
 
@@ -58,7 +58,7 @@ _Coming soon._
 
 ## Annotate MAGs 
 
-To annotate reads with ARGs from CARD we can use the `annotate-mags-card` action. We can choose from two different alignment tools. While [DIAMOND](https://www.nature.com/articles/nmeth.3176) is faster, [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) is more sensitive. By default, annotations include perfect matches (100% sequence identity) and strict matches (>95% sequence identity). Loose matches (>95% sequence identity) are optional and can be added if preferred.\
+To annotate reads with ARGs from CARD we can use the `annotate-mags-card` action. We can choose from two different alignment tools. While [DIAMOND](https://www.nature.com/articles/nmeth.3176) is faster, [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) is more sensitive. By default, annotations include perfect matches (100% sequence identity) and strict matches (>95% sequence identity). loose matches (>95% sequence identity) are optional and can be added if preferred. Please refer to the [RGI](https://github.com/arpcard/rgi) documentation for more information.\
 You can download MAGs to test [here](https://github.com/bokulich-lab/q2-amr/wiki/mags.qza).
 
 ```shell
