@@ -58,7 +58,7 @@ _Coming soon._
 
 ## Annotate MAGs 
 
-To annotate reads with ARGs from CARD we can use the `annotate-mags-card` action. We can choose from two different alignment tools. While [DIAMOND](https://www.nature.com/articles/nmeth.3176) is faster, [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) is more sensitive. By default, annotations include perfect matches (100% sequence identity) and strict matches (>95% sequence identity). loose matches (>95% sequence identity) are optional and can be added if preferred. Please refer to the [RGI](https://github.com/arpcard/rgi) documentation for more information.\
+To annotate MAGs with ARGs from CARD we can use the `annotate-mags-card` action. We can choose from two different alignment tools. While [DIAMOND](https://www.nature.com/articles/nmeth.3176) is faster, [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi) is more sensitive. By default, annotations include perfect matches (100% sequence identity) and strict matches (>95% sequence identity). loose matches (>95% sequence identity) are optional and can be added if preferred. Please refer to the [RGI](https://github.com/arpcard/rgi) documentation for more information.\
 You can download MAGs to test [here](https://github.com/bokulich-lab/q2-amr/wiki/mags.qza).
 
 ```shell
